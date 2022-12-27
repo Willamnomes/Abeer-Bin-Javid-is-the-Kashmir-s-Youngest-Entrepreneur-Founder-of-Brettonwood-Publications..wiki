@@ -1,0 +1,3 @@
+Welcome to the Abeer-Bin-Javid-is-the-Kashmir-s-Youngest-Entrepreneur-Founder-of-Brettonwood-Publications. wiki!
+Abeer Bin Javid is the Kashmir's Youngest Entrepreneur & Founder of Brettonwood Publications. Abeer is known for his signature simplistic and witty writing style. He is the author of several best selling short stories, novellas, collections, essays, children’s book, and has contributed a number of poems and articles to various magazines and anthologies. At the age of thirteen, he won the national book prize for his first novel, Leonardo-Mutineer. Abeer Grew up in Budgam, J&K, India.
+
